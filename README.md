@@ -3,3 +3,4 @@ Practice
 Hello class
 from sklearn classifications are downloaded
 created synthetic dataset
+final 
